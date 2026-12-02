@@ -3,502 +3,1148 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>クリスマススペシャル　特別個人セッション｜お悩みの根源を解き明かして、あなただけのハッピーレシピをみつける</title>
-<meta name="description" content="もう、同じ悩みを来年に持ち越さない。お悩みの根源を解き明かして、あなただけのハッピーレシピをみつける60分。通常25,000円が3,300円。先着5名。ハピ脳®メソッド 蘭野いっこ">
+<title>クリスマス特別個人セッション｜ハピ脳®メソッド 蘭野いっこ</title>
+<meta name="description" content="引き寄せも潜在意識も学んだのに、なぜか現実が変わらないあなたへ。お悩みの根源をひも解き、あなただけの夢の叶え方を見つける60分。Zoom・3,300円・先着5名。">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&display=swap">
-
-<!-- ============================================================
-     クリスマススペシャル 特別個人セッション 申込ページ
-
-     ★ 直す場所は、ぜんぶ「◯」で書いてあります。
-       このページの中を「◯」で探すと、全部見つかります。
-       (1) 公式LINEのリンク … 4か所
-       (2) 残りの人数
-       (3) 画像 … main.webp ／ photo.jpg
-     ============================================================ -->
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&display=swap" rel="stylesheet">
 
 <style>
-/* ----- いろの設定 ----- */
-:root{
-  --red:      #c0392f;
-  --pink:     #e0356f;
-  --pink-dp:  #c01f58;
-  --pink-lt:  #fdeaf1;
-  --brown:    #5a3a2e;
-  --gold:     #c9a227;
-  --gold-lt:  #f3e6c0;
-  --cream:    #fdf8f0;
-  --white:    #fffdfa;
-  --ink:      #3d2b26;
-  --ink-sub:  #6b544c;
-
-  /* ページ全体の文字は、この明朝体でそろえています */
-  --mincho: "Zen Old Mincho","Yu Mincho","YuMincho","Hiragino Mincho ProN",serif;
+:root {
+  --pink: #bd3865;
+  --pink-dark: #a32b52;
+  --pink-light: #fcecf1;
+  --gold: #b99a54;
+  --gold-light: #eadcbd;
+  --cream: #fdf8f1;
+  --white: #fffdfa;
+  --brown: #634238;
+  --ink: #40312d;
+  --muted: #6b5750;
 }
 
-*{ box-sizing:border-box; margin:0; padding:0; }
-html{ scroll-behavior:smooth; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 
-body{
-  font-family:var(--mincho);
-  color:var(--ink);
-  line-height:2.02;
-  font-size:17.5px;
-  font-weight:400;
-  letter-spacing:.02em;
-  padding-bottom:84px;
-  overflow-x:hidden;
-  background:var(--cream);
-}
-img{ max-width:100%; display:block; }
-.wrap{ width:100%; max-width:680px; margin:0 auto; padding:0 20px; }
-section{ padding:50px 0; position:relative; }
-
-/* ===== 上の大きい画像 ===== */
-.hero{ padding:0; background:#fff; }
-.hero img{ width:100%; }
-
-/* ===== 見出し ===== */
-.h2{
-  font-weight:700; font-size:27px; line-height:1.62;
-  color:var(--brown); text-align:center; margin-bottom:32px;
-}
-.h2 em{ font-style:normal; color:var(--pink); }
-.h2::after{
-  content:""; display:block; width:110px; height:3px; border-radius:3px;
-  margin:18px auto 0;
-  background:linear-gradient(90deg,transparent,var(--gold) 25%,var(--gold) 75%,transparent);
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Zen Old Mincho", "Yu Mincho", serif;
+  font-size: 17px;
+  line-height: 1.95;
+  padding-bottom: 100px;
 }
 
-/* ===== 申込ボタン ===== */
-.cta{ text-align:center; }
-.btn{
-  display:block; width:100%; max-width:470px; margin:0 auto;
-  background:linear-gradient(170deg,#e8457c 0%,#d41f5f 55%,#b4164e 100%);
-  color:#fff; text-decoration:none;
-  font-weight:900; font-size:21px; line-height:1.5;
-  padding:21px 18px; border-radius:60px;
-  box-shadow:0 7px 0 #94103f, 0 12px 24px rgba(180,22,78,.3);
-  transition:transform .12s, box-shadow .12s;
-}
-.btn:active{ transform:translateY(4px); box-shadow:0 3px 0 #94103f; }
-.btn small{ display:block; font-size:15px; font-weight:700; opacity:.95; margin-top:3px; }
-.btn-note{ font-size:17.5px; font-weight:700; color:var(--ink); margin-top:16px; line-height:1.9; }
-.btn-note b{ color:var(--pink-dp); font-weight:900; }
+img { max-width: 100%; display: block; }
 
-/* ===== お悩みチェック ===== */
-.worry{ background:var(--white); }
-.checks{ max-width:520px; margin:0 auto; }
-.check{
-  display:flex; gap:14px; align-items:flex-start;
-  background:var(--cream); border:2px solid var(--gold-lt); border-radius:16px;
-  padding:16px 19px; margin-bottom:12px;
-  font-weight:700; line-height:1.78;
-}
-.check .box{
-  flex:none; width:26px; height:26px; margin-top:5px;
-  border:2.5px solid var(--pink); border-radius:7px;
-  background:#fff; position:relative;
-}
-.check .box::after{
-  content:""; position:absolute; left:7px; top:2px;
-  width:7px; height:13px;
-  border-right:3px solid var(--pink); border-bottom:3px solid var(--pink);
-  transform:rotate(42deg);
+h1, h2, h3, p, dl, dd {
+  margin: 0;
 }
 
-/* ===== 気球と鎖 ===== */
-.why{ background:linear-gradient(180deg,#fff6f9 0%,#fdf8f0 100%); }
-.balloon-box{
-  background:var(--white); border-radius:22px;
-  padding:24px 20px 20px;
-  box-shadow:0 5px 18px rgba(90,58,46,.08);
-  margin-bottom:26px;
-}
-.balloon-box svg,
-.balloon-box img{ display:block; margin:0 auto; width:100%; max-width:280px; height:auto; }
-.balloon-cap{
-  text-align:center; margin-top:12px;
-  font-weight:700; font-size:18px; line-height:1.8; color:var(--brown);
-}
-.why p{ margin-bottom:18px; text-align:center; }
-.why .strong{
-  font-weight:700; font-size:22px; line-height:1.8;
-  color:var(--pink-dp); text-align:center; margin:26px 0 10px;
-}
-.quote-words{ display:flex; flex-wrap:wrap; gap:9px; justify-content:center; margin:20px 0; }
-.quote-words span{
-  background:#fff; border:2px dashed var(--pink); border-radius:40px;
-  padding:7px 17px; font-weight:700; font-size:16px; color:var(--pink-dp);
+p + p { margin-top: 15px; }
+
+section { padding: 42px 0; }
+
+.wrap {
+  max-width: 680px;
+  width: 100%;
+  margin: auto;
+  padding: 0 22px;
 }
 
-/* ===== 60分ですること ===== */
-.doing{ background:var(--white); }
-.recipe{
-  background:linear-gradient(165deg,#fff8fb 0%,#fdeaf1 100%);
-  border:3px solid var(--gold); border-radius:24px;
-  padding:34px 24px; text-align:center; position:relative; margin-bottom:26px;
-}
-.recipe::before{
-  content:"🎄"; position:absolute; top:-19px; left:50%; transform:translateX(-50%);
-  background:var(--white); padding:0 12px; font-size:28px; line-height:1;
-}
-.recipe .r1{ font-weight:700; font-size:22px; line-height:1.75; color:var(--brown); }
-.recipe .r2{ font-weight:900; font-size:30px; line-height:1.55; color:var(--pink); margin-top:8px; }
-.recipe .r2 small{ font-size:21px; color:var(--brown); font-weight:700; }
-.doing p{ margin-bottom:16px; text-align:center; }
+.white { background: var(--white); }
 
-/* ===== こんな方に ===== */
-.forwho{ background:linear-gradient(180deg,#fdf8f0 0%,#fff6f9 100%); }
-.for-list{ max-width:520px; margin:0 auto; }
-.for-item{
-  display:flex; gap:13px; align-items:flex-start;
-  background:var(--white); border-radius:16px;
-  padding:16px 19px; margin-bottom:12px;
-  box-shadow:0 3px 10px rgba(90,58,46,.06);
-  font-weight:700; line-height:1.8;
-}
-.for-item::before{ content:"🎁"; flex:none; font-size:20px; line-height:1.6; }
-
-/* ===== お申込みの流れ ===== */
-.flow{ background:var(--white); }
-.steps{ max-width:520px; margin:0 auto; }
-.step{ display:flex; gap:16px; align-items:flex-start; padding-bottom:24px; position:relative; }
-.step:not(:last-child)::before{
-  content:""; position:absolute; left:21px; top:46px; bottom:2px;
-  width:3px; background:var(--gold-lt); border-radius:3px;
-}
-.step .no{
-  flex:none; width:44px; height:44px; border-radius:50%;
-  background:linear-gradient(165deg,#e8457c,#c01f58);
-  color:#fff; font-weight:900; font-size:21px;
-  display:flex; align-items:center; justify-content:center;
-  box-shadow:0 3px 8px rgba(192,31,88,.28); position:relative; z-index:2;
-}
-.step .txt{ padding-top:3px; font-weight:700; line-height:1.75; }
-.step .word{
-  display:inline-block; background:var(--pink-lt); border:2px solid var(--pink);
-  border-radius:8px; padding:1px 11px; font-weight:900; color:var(--pink-dp);
+.pink-bg {
+  background: linear-gradient(#fff5f8, var(--cream));
 }
 
-/* ===== 料金 ===== */
-.info{ background:linear-gradient(180deg,#fff6f9 0%,#fdf8f0 100%); }
-.price-card{
-  background:var(--white); border:3px solid var(--red); border-radius:22px;
-  overflow:hidden; box-shadow:0 7px 22px rgba(192,57,47,.14);
-  max-width:520px; margin:0 auto;
-}
-.price-head{
-  background:linear-gradient(165deg,#d14338,#a92c24);
-  color:#fff; text-align:center; padding:15px 14px;
-  font-weight:900; font-size:21px; letter-spacing:.06em;
-}
-.price-body{ padding:24px 22px; }
-.price-row{
-  display:flex; justify-content:space-between; gap:14px;
-  padding:12px 2px; border-bottom:2px dotted var(--gold-lt);
-  font-size:17px; line-height:1.7;
-}
-.price-row:last-of-type{ border-bottom:none; }
-.price-row dt{ flex:none; font-weight:900; color:var(--brown); }
-.price-row dd{ text-align:right; font-weight:700; }
-.price-big{ text-align:center; padding:20px 0 4px; }
-.price-big .was{
-  font-size:22px; color:var(--ink-sub);
-  text-decoration:line-through; text-decoration-color:var(--red); text-decoration-thickness:2px;
-}
-.price-big .arrow{ font-size:21px; color:var(--brown); margin:0 8px; }
-.price-big .now{ font-weight:900; font-size:40px; color:var(--pink); }
-.price-big .now small{ font-size:23px; }
-.limit{
-  margin-top:16px; text-align:center;
-  background:var(--pink-lt); border:2px solid var(--pink); border-radius:14px;
-  padding:13px 14px; font-weight:900; font-size:19px; color:var(--pink-dp); line-height:1.7;
+.center { text-align: center; }
+
+.hero img {
+  width: 100%;
+  max-width: 680px;
+  margin: auto;
 }
 
-/* ===== プロフィール ===== */
-.profile{ background:var(--white); }
-.pf-card{
-  background:var(--cream); border-radius:24px;
-  padding:30px 22px 26px; text-align:center;
-  box-shadow:0 5px 18px rgba(90,58,46,.08);
-  max-width:560px; margin:0 auto;
+h1 {
+  font-size: 29px;
+  line-height: 1.6;
+  color: var(--brown);
+  text-align: center;
+  font-weight: 900;
+  margin-bottom: 20px;
 }
-.pf-photo{
-  width:168px; height:168px; border-radius:50%;
-  object-fit:cover; object-position:center top;
-  margin:0 auto 18px; border:5px solid #fff;
-  box-shadow:0 5px 16px rgba(90,58,46,.18);
+
+h2 {
+  font-size: 26px;
+  text-align: center;
+  line-height: 1.6;
+  color: var(--brown);
+  margin-bottom: 26px;
+  font-weight: 900;
 }
-.pf-role{ font-size:15.5px; color:var(--pink-dp); font-weight:900; letter-spacing:.06em; }
-.pf-name{ font-weight:900; font-size:31px; color:var(--brown); line-height:1.4; margin:4px 0 16px; }
-.pf-name small{ display:block; font-size:13.5px; color:var(--ink-sub); letter-spacing:.16em; font-weight:400; margin-top:4px; }
-.pf-list{ list-style:none; text-align:left; max-width:420px; margin:0 auto 20px; }
-.pf-list li{ font-size:16px; line-height:1.8; padding:6px 0 6px 24px; position:relative; font-weight:700; }
-.pf-list li::before{ content:"♡"; position:absolute; left:2px; top:6px; color:var(--pink); font-size:15px; }
-.pf-story{ text-align:left; line-height:1.95; }
-.pf-story p{ margin-bottom:14px; }
 
-/* ===== よくあるご質問 ===== */
-.faq{ background:linear-gradient(180deg,#fdf8f0 0%,#fff6f9 100%); }
-.qa{
-  background:var(--white); border-radius:18px; padding:20px;
-  margin:0 auto 14px; max-width:560px;
-  box-shadow:0 3px 10px rgba(90,58,46,.06);
+h2::after {
+  content: "";
+  display: block;
+  width: 85px;
+  height: 2px;
+  background: var(--gold);
+  margin: 14px auto 0;
 }
-.qa .q{ font-weight:900; font-size:18px; color:var(--brown); line-height:1.7; padding-left:32px; position:relative; margin-bottom:8px; }
-.qa .q::before{ content:"Q"; position:absolute; left:0; top:0; font-size:21px; color:var(--pink); font-weight:900; }
-.qa .a{ font-size:16.5px; line-height:1.9; color:var(--ink-sub); padding-left:32px; position:relative; }
-.qa .a::before{ content:"A"; position:absolute; left:1px; top:0; font-size:20px; color:var(--gold); font-weight:900; }
 
-/* ===== 最後 ===== */
-.last{ background:linear-gradient(170deg,#fff4f8 0%,#fde6ee 60%,#fff8f2 100%); text-align:center; }
-.last .msg{ font-weight:700; font-size:23px; line-height:1.85; color:var(--brown); margin-bottom:26px; }
-.last .msg em{ font-style:normal; color:var(--pink); }
-
-/* ===== 下の固定ボタン ===== */
-.fixed{
-  position:fixed; left:0; right:0; bottom:0; z-index:50;
-  background:rgba(255,253,250,.96); border-top:2px solid var(--gold-lt);
-  padding:10px 16px 12px; box-shadow:0 -4px 16px rgba(90,58,46,.1);
+em {
+  color: var(--pink);
+  font-style: normal;
 }
-.fixed a{
-  display:block; max-width:470px; margin:0 auto;
-  background:linear-gradient(170deg,#e8457c 0%,#d41f5f 55%,#b4164e 100%);
-  color:#fff; text-decoration:none; text-align:center;
-  font-weight:900; font-size:18px; line-height:1.45;
-  padding:14px; border-radius:50px; box-shadow:0 4px 0 #94103f;
+
+.eyebrow {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--pink-dark);
+  margin-bottom: 15px;
 }
-.fixed a small{ display:block; font-size:13px; font-weight:700; opacity:.95; margin-top:1px; }
 
-footer{ background:var(--brown); color:#f6ece4; text-align:center; padding:26px 20px 30px; font-size:14px; line-height:1.9; }
-footer b{ font-size:15.5px; letter-spacing:.06em; }
+.lead {
+  text-align: center;
+  line-height: 1.9;
+}
 
-@media (max-width:480px){
-  body{ font-size:17px; }
-  .h2{ font-size:23.5px; }
-  .recipe .r2{ font-size:25px; }
-  .recipe .r2 small{ font-size:18px; }
-  .price-big .now{ font-size:35px; }
-  .pf-name{ font-size:27px; }
-  .btn{ font-size:19px; padding:19px 14px; }
-  .last .msg{ font-size:20.5px; }
+.facts {
+  margin: 20px 0;
+  text-align: center;
+  font-weight: 700;
+  color: var(--brown);
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  max-width: 470px;
+  margin: 20px auto 0;
+  padding: 17px 14px;
+  text-align: center;
+  border-radius: 40px;
+  background: linear-gradient(165deg,#d94e7a,#aa2854);
+  color: white;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.5;
+  text-decoration: none;
+  box-shadow: 0 4px 0 #86203f;
+}
+
+.btn small {
+  display: block;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.note {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 15px;
+}
+
+.check {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: var(--cream);
+  border: 1px solid var(--gold-light);
+  border-radius: 13px;
+  padding: 15px;
+  margin-bottom: 12px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.check::before {
+  content: "✓";
+  color: var(--pink);
+  font-size: 21px;
+  font-weight: 900;
+}
+
+.balloon {
+  max-width: 460px;
+  margin: 25px auto;
+  padding: 20px;
+  background: var(--white);
+  border: 1px solid var(--gold-light);
+  border-radius: 20px;
+}
+
+.balloon img {
+  max-width: 250px;
+  width: 100%;
+  margin: auto;
+  border-radius: 12px;
+}
+
+.balloon p {
+  text-align: center;
+  font-size: 15px;
+  margin-top: 15px;
+}
+
+.words {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 22px 0;
+}
+
+.words span {
+  padding: 5px 13px;
+  border-radius: 22px;
+  border: 1px solid #e4b6c6;
+  background: white;
+  color: var(--pink-dark);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.recipe {
+  padding: 25px 16px;
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  background: linear-gradient(#fff9fb,#fff4ef);
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.recipe .r-top {
+  display: block;
+  font-size: 27px;
+  font-weight: 900;
+  color: var(--brown);
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.recipe strong {
+  font-size: 30px;
+  color: var(--pink);
+  line-height: 1.6;
+}
+
+.outcome {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--gold-light);
+}
+
+.number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--pink-light);
+  color: var(--pink-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  font-weight: 900;
+}
+
+.outcome h3 {
+  font-size: 19px;
+  color: var(--brown);
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.outcome p {
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.message {
+  background: var(--cream);
+  border-left: 3px solid var(--gold);
+  padding: 17px;
+  margin-top: 22px;
+  font-size: 16px;
+}
+
+.case {
+  padding: 22px;
+  margin-bottom: 18px;
+  border: 1px solid var(--gold-light);
+  border-radius: 18px;
+  background: var(--white);
+}
+
+.case h3 {
+  font-size: 20px;
+  color: var(--brown);
+  margin-bottom: 14px;
+}
+
+.case p {
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.case-label {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.after {
+  border-top: 1px solid var(--gold-light);
+  padding-top: 12px;
+  color: var(--pink-dark);
+  font-weight: 700;
+}
+
+.profile {
+  background: var(--cream);
+  padding: 25px 20px;
+  border-radius: 20px;
+}
+
+.profile img {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  margin: 0 auto 15px;
+  border: 4px solid white;
+}
+
+.profile-name {
+  font-size: 28px;
+  font-weight: 900;
+  text-align: center;
+  color: var(--brown);
+}
+
+.profile ul {
+  padding-left: 22px;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+
+.profile-story {
+  font-size: 16px;
+}
+
+.price-card {
+  max-width: 520px;
+  margin: auto;
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.price-head {
+  padding: 15px;
+  text-align: center;
+  font-weight: 900;
+  color: var(--pink-dark);
+  background: var(--pink-light);
+}
+
+.price-body { padding: 22px; }
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--gold-light);
+  font-size: 16px;
+}
+
+.price-row dt {
+  font-weight: 700;
+  color: var(--brown);
+}
+
+.price-row dd { text-align: right; }
+
+.price {
+  text-align: center;
+  margin-top: 22px;
+  line-height: 1.6;
+}
+
+.price .was {
+  font-size: 17px;
+  color: var(--muted);
+}
+
+.price .now {
+  font-size: 35px;
+  font-weight: 900;
+  color: var(--pink);
+}
+
+.price .now small { font-size: 20px; }
+
+.price-reason {
+  max-width: 520px;
+  margin: 25px auto 0;
+  font-size: 16px;
+}
+
+.qa {
+  background: var(--white);
+  border: 1px solid var(--gold-light);
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 14px;
+}
+
+.qa h3 {
+  font-size: 17px;
+  color: var(--brown);
+  margin-bottom: 8px;
+}
+
+.qa h3::before {
+  content: "Q. ";
+  color: var(--pink);
+}
+
+.qa p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 22px;
+  font-weight: 700;
+}
+
+.step small {
+  display: block;
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.last {
+  background: linear-gradient(#fff5f8,#fce8ef);
+  text-align: center;
+}
+
+.last-message {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--brown);
+  line-height: 1.7;
+}
+
+.fixed {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  padding: 10px 15px 13px;
+  background: rgba(255,253,250,.97);
+  border-top: 1px solid var(--gold-light);
+}
+
+.fixed .btn {
+  margin: 0 auto;
+  padding: 11px;
+  font-size: 17px;
+}
+
+.fixed .btn small { font-size: 12px; }
+
+footer {
+  padding: 25px 15px;
+  background: var(--brown);
+  color: white;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media(max-width:480px) {
+  body { font-size: 16.5px; }
+  section { padding: 34px 0; }
+  .wrap { padding: 0 19px; }
+  h1 { font-size: 25px; }
+  h2 { font-size: 23px; }
+  .recipe .r-top {
+  display: block;
+  font-size: 27px;
+  font-weight: 900;
+  color: var(--brown);
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.recipe strong { font-size: 26px; }
+  .btn { font-size: 18px; }
+  .last-message { font-size: 22px; }
 }
 </style>
 </head>
+
 <body>
 
-<!-- ============ 上の大きい画像 ============ -->
+<!-- ① メイン画像 -->
+
 <div class="hero">
-  <img src="main.webp" alt="クリスマススペシャル　もう、同じ悩みを来年に持ち越さない。お悩みの根源を解き明かして、あなただけのハッピーレシピをみつける。25,000円が3,300円。2026のうちに！">
+  <img src="main.webp"
+       alt="クリスマススペシャル 特別個人セッション">
 </div>
 
-<!-- ============ ボタン① ============ -->
-<section style="padding:30px 0 34px;">
-  <div class="wrap cta">
-    <!-- ◯ 公式LINEのリンク（1か所め） -->
-    <a class="btn" href="https://lin.ee/o5mOoQG" target="_blank" rel="noopener">
-      公式LINEで申し込む
-      <small>「クリスマス」と送ってください</small>
-    </a>
-    <p class="btn-note">
-      お申込みは、公式LINEに<b>「クリスマス」</b>と送るだけ。<br>
-      <b>先着5名さま</b>です。
+<!-- ② ファーストメッセージ -->
+
+<section>
+<div class="wrap">
+
+  <p class="eyebrow">
+    ハピ脳® クリスマス特別個人セッション
+  </p>
+
+  <h1>
+    たくさん学んできたのに、<br>
+    なぜか現実が変わらない。<br>
+    <em>そんなあなたへ。</em>
+  </h1>
+
+  <p class="lead">
+    もう、ひとりで頑張らなくて<br>
+    いいんですよ。<br><br>
+
+    今のお悩みをひも解き、<br>
+    あなたに合った次の一歩を<br>
+    一緒に見つける60分です。
+  </p>
+
+  <p class="facts">
+    マンツーマン・Zoom 60分<br>
+    クリスマス特別価格 3,300円<br>
+    先着5名さま
+  </p>
+
+  <a class="btn" href="https://lin.ee/o5mOoQG">
+    公式LINEで申し込む
+    <small>「クリスマス」と送ってください</small>
+  </a>
+
+  <p class="note">
+    今回のセッションだけのご参加も歓迎です。
+  </p>
+
+  <p class="note">
+    ハピ脳®メソッド開発者・著者 蘭野いっこ<br>
+    500名以上のコミュニティ主催
+  </p>
+
+</div>
+</section>
+
+<!-- ③ お悩み -->
+
+<section class="white">
+<div class="wrap">
+
+  <h2>こんなこと、<br><em>ありませんか？</em></h2>
+
+  <div class="check">
+    引き寄せも、潜在意識も学んだのに、
+    なかなか望む現実にならない
+  </div>
+
+  <div class="check">
+    本当はやりたいことがあるのに、
+    お金や年齢が気になって踏み出せない
+  </div>
+
+  <div class="check">
+    家族や周りを優先して、
+    自分のことはいつも後回し
+  </div>
+
+  <div class="check">
+    人間関係や仕事で、
+    なぜか同じような悩みを繰り返してしまう
+  </div>
+
+  <div class="check">
+    「私の人生、こんなものじゃない！」
+    と思いながら、
+    何から変えたらいいのかわからない
+  </div>
+
+  <div class="check">
+    するっと望みを叶えたい
+  </div>
+
+</div>
+</section>
+
+<!-- ④ なぜ現実が変わらないのか -->
+
+<section class="pink-bg">
+<div class="wrap">
+
+  <h2>
+    なぜ、学んでも<br>
+    <em>現実が変わらないの？</em>
+  </h2>
+
+  <p class="center">
+    私も、そうでした。<br>
+    引き寄せも、潜在意識も学んだのに。
+  </p>
+
+  <div class="balloon">
+    <img src="kikyu.jpg"
+         alt="太い鎖で地面につながれている気球">
+
+    <p>
+      気球のように、ふわっと上にあがりたいのに。<br>
+      太い鎖で地面につながれているような状態。
     </p>
   </div>
-</section>
 
-<!-- ============ こんなこと、ありませんか？ ============ -->
-<section class="worry">
-  <div class="wrap">
-    <h2 class="h2">こんなこと、<br><em>ありませんか？</em></h2>
-    <div class="checks">
-      <div class="check"><span class="box"></span><span>引き寄せも、潜在意識も学んだのに、<br>なかなか叶わない</span></div>
-      <div class="check"><span class="box"></span><span>人生が、なぜか滞っている</span></div>
-      <div class="check"><span class="box"></span><span>「どうせ私なんて」と、つい思ってしまう</span></div>
-      <div class="check"><span class="box"></span><span>同じ悩みを、来年に持ち越したくない</span></div>
-    </div>
+  <p>
+    望む未来に進みたい気持ちがあっても、
+    無意識の思い込みや、
+    これまで身につけてきた心のクセが、
+    一歩を踏み出しにくくしていることがあります。
+  </p>
+
+  <div class="words">
+    <span>どうせ私なんて</span>
+    <span>迷惑をかけたらいけない</span>
+    <span>もっと頑張らないと</span>
   </div>
+
+  <p>
+    ハピ脳®では、心の土台と脳の使い方の両面から、
+    インナーチャイルドや無意識の思い込みにも
+    目を向けていきます。
+  </p>
+
+  <p class="center" style="margin-top:24px;">
+    <strong>
+      新しい知識を増やすよりも、<br>
+      今のあなたに何が必要なのかを<br>
+      一緒に見つけてみませんか？
+    </strong>
+  </p>
+
+</div>
 </section>
 
-<!-- ============ なぜ、叶わないのか ============ -->
-<section class="why">
-  <div class="wrap">
-    <h2 class="h2">夢は、叶う。<br>でも<em>叶わない人</em>も、<br>たくさんいます</h2>
+<!-- ⑤ 60分で得られること -->
 
-    <p>私も、そうでした。<br>引き寄せも、潜在意識も学んだのに。</p>
+<section class="white">
+<div class="wrap">
 
-    <div class="balloon-box">
-      <img src="kikyu.jpg" alt="上にあがりたい気球が、地面に打ったくいに太い鎖でつながれている絵" style="border-radius:16px;">
-      <p class="balloon-cap">
-        気球のように、ふわっと上にあがりたいのに。<br>
-        太い鎖で、地面の奥深くにつながっている。
+  <h2>
+    60分で、<br>
+    <em>一緒に見つける3つのこと</em>
+  </h2>
+
+  <div class="recipe">
+    <span class="r-top">お悩みの根源をひも解いて</span>
+    <strong>
+      あなただけの<br>
+      夢の叶え方を見つける
+    </strong>
+    <p class="note">
+      あなた自身のハッピーレシピへ
+    </p>
+  </div>
+
+  <div class="outcome">
+    <span class="number">01</span>
+    <div>
+      <h3>なぜ、同じ悩みを繰り返しているのか</h3>
+      <p>
+        何に悩んでいるのか、
+        本当はどうなりたいのか。
+        お話を伺いながら、
+        今のお悩みとその背景を整理していきます。
       </p>
     </div>
-
-    <p>心の奥深くに、<br>夢や望みを止めているものがあるんですよね。</p>
-
-    <div class="quote-words">
-      <span>どうせ私なんて</span>
-      <span>迷惑をかけたらいけない</span>
-      <span>もっと頑張らないと</span>
-    </div>
-
-    <p class="strong">そこ、溶かしませんか？</p>
   </div>
-</section>
 
-<!-- ============ 60分ですること ============ -->
-<section class="doing">
-  <div class="wrap">
-    <h2 class="h2">60分で、<br><em>すること</em></h2>
-
-    <div class="recipe">
-      <div class="r1">お悩みの根源を解き明かして</div>
-      <div class="r2">あなただけの<br>ハッピーレシピ<small>を</small><br>みつける</div>
-    </div>
-
-    <p>おひとりずつ、ZOOMでお話しします。<br>
-    いま困っていることの根っこを、<br>いっしょに見つけていきます。</p>
-  </div>
-</section>
-<!-- ============ お申込みの流れ ============ -->
-<section class="flow">
-  <div class="wrap">
-    <h2 class="h2">お申込みの<em>流れ</em></h2>
-    <div class="steps">
-      <div class="step">
-        <div class="no">1</div>
-        <div class="txt">公式LINEに <span class="word">クリスマス</span> と送る</div>
-      </div>
-      <div class="step">
-        <div class="no">2</div>
-        <div class="txt">お支払いのご案内が届きます</div>
-      </div>
-      <div class="step">
-        <div class="no">3</div>
-        <div class="txt">日にちを決めます（12月前半）</div>
-      </div>
-      <div class="step">
-        <div class="no">4</div>
-        <div class="txt">ZOOMで60分、お話しします</div>
-      </div>
+  <div class="outcome">
+    <span class="number">02</span>
+    <div>
+      <h3>なぜ、望んでいるのに進めないのか</h3>
+      <p>
+        自分では当たり前になっている
+        思考や感情のクセ、
+        無意識の思い込みなどに目を向けます。
+      </p>
     </div>
   </div>
+
+  <div class="outcome">
+    <span class="number">03</span>
+    <div>
+      <h3>これから、何をすればいいのか</h3>
+      <p>
+        これから何を意識し、
+        どんな一歩を踏み出すとよいのか。
+        お一人おひとりに合った
+        具体的なヒントをお伝えします。
+      </p>
+    </div>
+  </div>
+
+  <div class="message">
+    悩みがまとまっていなくても、
+    うまく話せなくても大丈夫。<br>
+    今のあなたのペースでお話しくださいね。
+  </div>
+
+  <a class="btn" href="https://lin.ee/o5mOoQG">
+    公式LINEで申し込む
+    <small>「クリスマス」と送ってください</small>
+  </a>
+
+  <p class="note">
+    Zoom 60分・3,300円
+  </p>
+
+</div>
 </section>
 
-<!-- ============ 料金 ============ -->
-<section class="info">
-  <div class="wrap">
-    <h2 class="h2">クリスマススペシャル<br><em>特別個人セッション</em></h2>
+<!-- ⑥ 受講生の事例 -->
+<!-- 公開前に掲載許可と内容をご確認ください -->
 
-    <div class="price-card">
-      <div class="price-head">🎄 ご案内 🎄</div>
-      <div class="price-body">
-        <dl>
-          <div class="price-row"><dt>時間</dt><dd>60分</dd></div>
-          <div class="price-row"><dt>場所</dt><dd>ZOOM（オンライン）</dd></div>
-          <div class="price-row"><dt>日にち</dt><dd>12月前半<br>ご相談で決めます</dd></div>
-          <div class="price-row"><dt>定員</dt><dd>先着5名さま</dd></div>
-        </dl>
+<section class="pink-bg">
+<div class="wrap">
 
-        <div class="price-big">
-          <span class="was">25,000円</span>
-          <span class="arrow">→</span>
-          <span class="now">3,300<small>円</small></span>
+  <h2>
+    ハピ脳®で見つけた<br>
+    <em>人生が変わるきっかけ</em>
+  </h2>
+
+  <p class="center" style="margin-bottom:25px;">
+    これまでのハピ脳®講座受講生の事例です。
+  </p>
+
+  <div class="case">
+
+    <h3>🌸 Mさん</h3>
+
+    <p>
+      <span class="case-label">BEFORE</span>
+      無意識に我慢ばかりしていた人生。
+      自分の気持ちを後回しにしていました。
+    </p>
+
+    <p class="after">
+      <span class="case-label">AFTER</span>
+      パートナーとの関係も仕事も好転！
+      使命の仕事がわかり、歩みだしました。
+    </p>
+
+  </div>
+
+  <div class="case">
+
+    <h3>🌸 Yさん</h3>
+
+    <p>
+      <span class="case-label">BEFORE</span>
+      人生にもやもやを感じ、夫にもやもや。
+      お金のことにも不安を抱えていました。
+    </p>
+
+    <p class="after">
+      <span class="case-label">AFTER</span>
+      仕事や収入が大好転！　夫が変化！
+      自分の使命が明らかになり、
+      どんどん行動ができるようになりました。
+    </p>
+
+  </div>
+
+  <div class="case">
+
+    <h3>🌸 Eさん</h3>
+
+    <p>
+      <span class="case-label">BEFORE</span>
+      家族を優先してしまい、自信をなくし、
+      動けなくなっていました。
+    </p>
+
+    <p class="after">
+      <span class="case-label">AFTER</span>
+      心から軽くなり、安心感を取り戻し、
+      あり得ないレベルの転職に成功！
+      家族からの呪縛も解けました。
+    </p>
+
+  </div>
+  <div class="case">
+
+    <h3>🌸 Tさん</h3>
+
+    <p>
+      <span class="case-label">BEFORE</span>
+      不登校の子供達を認めなければ！
+      と思いつつも、変わらない子供達に
+      焦りの気持ちでした。
+    </p>
+
+    <p class="after">
+      <span class="case-label">AFTER</span>
+      私の心が軽くなったら、子供達も元気に！
+      再就職し、仕事もステップアップしました！
+    </p>
+
+  </div>
+
+  <p class="note">
+    ※ハピ脳®講座を通じた個人の体験です。
+  </p>
+
+</div>
+</section>
+
+<!-- ⑦ プロフィール -->
+
+<section class="white">
+<div class="wrap">
+
+  <h2>お話しする人</h2>
+
+  <div class="profile">
+
+    <img src="photo.jpg" alt="蘭野いっこ">
+
+    <p class="eyebrow">
+      ハピ脳®メソッド開発者
+    </p>
+
+    <p class="profile-name">蘭野 いっこ</p>
+
+    <ul>
+      <li>花咲きアカデミー代表</li>
+      <li>
+        『幸せ脳へのふしぎな旅』著者
+        Amazon 5部門1位
+      </li>
+      <li>
+        コミュニティ「ハピ脳で幸せ創造」主催
+        （500名以上）
+      </li>
+      <li>毎朝7時半からのライブ配信を継続中</li>
+    </ul>
+
+    <div class="profile-story">
+
+      <p>
+        優秀でいなければ。
+        いい人でいなければ。
+      </p>
+
+      <p>
+        そう思って生きてきて、
+        うつと対人恐怖になりました。
+        娘は不登校になりました。
+      </p>
+
+      <p>
+        心理学・脳科学・潜在意識・
+        インナーチャイルドを学ぶ中で、
+        気づいたのです。
+      </p>
+
+      <p>
+        <strong>
+          頑張る順番が、逆だったと。
+        </strong>
+      </p>
+
+      <p>
+        まず安心すること。
+        そこから本音が出てくること。
+      </p>
+
+      <p>
+        順番を変えたら、
+        私の人生は動きはじめました。
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
+</section>
+
+<!-- ⑧ 料金 -->
+
+<section class="pink-bg">
+<div class="wrap">
+
+  <h2>
+    クリスマススペシャル<br>
+    <em>特別個人セッション</em>
+  </h2>
+
+  <div class="price-card">
+
+    <div class="price-head">
+      🎄 ハピ脳® マンツーマンセッション
+    </div>
+
+    <div class="price-body">
+
+      <dl>
+
+        <div class="price-row">
+          <dt>時間</dt>
+          <dd>60分</dd>
         </div>
 
-        <!-- ◯ 残りの人数を出すときは、この行を書きかえてください -->
-        <p class="limit">年末のラッキーを<br>受け取れるのは、5名だけ！</p>
+        <div class="price-row">
+          <dt>場所</dt>
+          <dd>Zoom（オンライン）</dd>
+        </div>
+
+        <div class="price-row">
+          <dt>日程</dt>
+          <dd>12月前半<br>ご相談のうえ決定</dd>
+        </div>
+
+        <div class="price-row">
+          <dt>定員</dt>
+          <dd>先着5名さま</dd>
+        </div>
+
+      </dl>
+
+      <div class="price">
+
+        <div class="was">通常 25,000円</div>
+
+        <div style="font-size:15px;">
+          クリスマス特別価格
+        </div>
+
+        <div class="now">
+          3,300<small>円</small>
+        </div>
+
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- ============ ボタン② ============ -->
-<section style="padding:34px 0 10px;">
-  <div class="wrap cta">
-    <!-- ◯ 公式LINEのリンク（2か所め） -->
-    <a class="btn" href="https://lin.ee/o5mOoQG" target="_blank" rel="noopener">
-      公式LINEで申し込む
-      <small>「クリスマス」と送ってください</small>
-    </a>
-    <p class="btn-note">先着5名さまで、締め切ります。</p>
-  </div>
-</section>
-
-<!-- ============ プロフィール ============ -->
-<section class="profile">
-  <div class="wrap">
-    <h2 class="h2">お話しする人</h2>
-    <div class="pf-card">
-      <img class="pf-photo" src="photo.jpg" alt="蘭野いっこ">
-      <div class="pf-role">ハピ脳® メソッド 開発者</div>
-      <div class="pf-name">蘭野 いっこ<small>RANNO IKKO</small></div>
-      <ul class="pf-list">
-        <li>花咲きアカデミー 代表</li>
-        <li>『幸せ脳へのふしぎな旅』著者　Amazon 5部門1位</li>
-        <li>コミュニティ「ハピ脳で幸せ創造」主催（500名以上）</li>
-        <li>毎朝7時半からのライブ配信を2年弱、継続中</li>
-      </ul>
-      <div class="pf-story">
-        <p>優秀でいなければ、いい人でいなければ。そう思って生きてきて、うつと対人恐怖になりました。娘は不登校になりました。</p>
-        <p>そこから、心理学・脳科学・潜在意識・インナーチャイルドを学んで気づいたのです。がんばる順番が、逆だったと。</p>
-        <p>まず安心すること。そこから本音が出てくること。順番を変えたら、人生が動きはじめました。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ よくあるご質問 ============ -->
-<section class="faq">
-  <div class="wrap">
-    <h2 class="h2">よくある<em>ご質問</em></h2>
-
-    <div class="qa">
-      <div class="q">お支払いは、どうすればいいですか？</div>
-      <div class="a">公式LINEに「クリスマス」と送っていただいたあとに、ご案内します。先にお支払いをしていただく必要はありません。</div>
     </div>
 
-    <div class="qa">
-      <div class="q">講座に申し込まないといけませんか？</div>
-      <div class="a">いいえ。この60分だけで終わっていただいて、まったく問題ありません。ハピ脳®の講座は、ご希望の方にだけご案内しています。</div>
-    </div>
   </div>
+
+  <div class="price-reason">
+
+    <p><strong>なぜ、今回は特別価格なの？</strong></p>
+
+    <p>
+      2026年のうちに、
+      望む人生への一歩を踏み出していただきたい。
+    </p>
+
+    <p>
+      そして、ハピ脳®の考え方を
+      もっと多くの方に体験していただきたい。
+    </p>
+
+    <p>
+      そんな思いから、
+      今回はクリスマス特別価格でご用意しました。
+    </p>
+
+  </div>
+
+  <a class="btn" href="https://lin.ee/o5mOoQG">
+    公式LINEで申し込む
+    <small>「クリスマス」と送ってください</small>
+  </a>
+
+  <p class="note">先着5名さまで締め切ります。</p>
+
+</div>
 </section>
 
-<!-- ============ 最後 ============ -->
+<!-- ⑨ よくあるご質問 -->
+
+<section class="white">
+<div class="wrap">
+
+  <h2>よくある<em>ご質問</em></h2>
+
+  <div class="qa">
+
+    <h3>
+      何を相談したらいいか、
+      まだわからないのですが？
+    </h3>
+
+    <p>
+      大丈夫です。
+      なんとなくモヤモヤする、
+      何を変えたらいいのかわからない、
+      という状態でも、
+      お話を伺いながら一緒に整理していきます。
+    </p>
+
+  </div>
+
+  <div class="qa">
+
+    <h3>
+      今回のセッションだけでも受けられますか？
+    </h3>
+
+    <p>
+      はい、もちろんです。
+      ハピ脳®をさらに深く学びたい方には、
+      ご希望に応じて講座をご案内しています。
+    </p>
+
+  </div>
+
+  <div class="qa">
+
+    <h3>日程やお支払いはどうなりますか？</h3>
+
+    <p>
+      公式LINEに「クリスマス」と
+      送っていただいたあと、
+      ご希望の日程を相談し、
+      お支払い方法をご案内します。
+    </p>
+
+  </div>
+
+</div>
+</section>
+
+<!-- ⑩ お申し込みの流れ -->
+
+<section class="pink-bg">
+<div class="wrap">
+
+  <h2>お申し込みの<em>流れ</em></h2>
+
+  <div class="step">
+
+    <span class="number">1</span>
+
+    <div>
+      公式LINEに「クリスマス」と送る
+      <small>下のボタンからLINEを開いてください。</small>
+    </div>
+
+  </div>
+
+  <div class="step">
+
+    <span class="number">2</span>
+
+    <div>
+      ご希望の日程を相談する
+      <small>12月前半でご都合の合う日時を決めます。</small>
+    </div>
+
+  </div>
+
+  <div class="step">
+
+    <span class="number">3</span>
+
+    <div>
+      3,300円のお支払い
+      <small>お支払い方法をご案内します。</small>
+    </div>
+
+  </div>
+
+  <div class="step">
+
+    <span class="number">4</span>
+
+    <div>
+      当日、Zoomで60分の個人セッション
+    </div>
+
+  </div>
+
+</div>
+</section>
+
+<!-- ⑪ 最後のメッセージ -->
+
 <section class="last">
-  <div class="wrap">
-    <p class="msg">
-      もう、同じ悩みを<br><em>来年に持ち越さない。</em>
-    </p>
-    <!-- ◯ 公式LINEのリンク（3か所め） -->
-    <a class="btn" href="https://lin.ee/o5mOoQG" target="_blank" rel="noopener">
-      公式LINEで申し込む
-      <small>「クリスマス」と送ってください</small>
-    </a>
-    <p class="btn-note">
-      通常25,000円 → <b>3,300円</b>／60分・ZOOM<br>
-      <b>先着5名さま</b>
-    </p>
-  </div>
+<div class="wrap">
+
+  <p class="last-message">
+    もう、同じ悩みを<br>
+    <em>来年に持ち越さない。</em>
+  </p>
+
+  <p style="margin:22px 0;">
+    もう、ひとりで頑張らずに<br>
+    いらしてくださいね。<br><br>
+
+    2027年に向けて、<br>
+    一緒に一歩を踏み出しましょう。
+  </p>
+
+  <a class="btn" href="https://lin.ee/o5mOoQG">
+    公式LINEで申し込む
+    <small>「クリスマス」と送ってください</small>
+  </a>
+
+  <p class="note">
+    クリスマス特別価格 3,300円<br>
+    Zoom 60分・先着5名さま
+  </p>
+
+</div>
 </section>
 
 <footer>
-  <b>ハピ脳®メソッド　花咲きアカデミー</b><br>
+  ハピ脳®メソッド<br>
+  花咲きアカデミー<br>
   蘭野いっこ
 </footer>
 
-<!-- ============ 下の固定ボタン ============ -->
+<!-- スマホ画面下部の固定ボタン -->
+
 <div class="fixed">
-  <!-- ◯ 公式LINEのリンク（4か所め） -->
-  <a href="https://lin.ee/o5mOoQG" target="_blank" rel="noopener">
+
+  <a class="btn" href="https://lin.ee/o5mOoQG">
     公式LINEで申し込む
-    <small>3,300円／先着5名さま</small>
+    <small>「クリスマス」と送る｜3,300円・先着5名さま</small>
   </a>
+
 </div>
 
 </body>
